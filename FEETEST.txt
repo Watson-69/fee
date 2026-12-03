@@ -1,0 +1,18 @@
+THREE APPS
+notes app
+to do app
+Movie app 
+The things we learned
+we used API integration with TMDB, and a Supabase authentication system to save the data and data security
+and also we used secured routing (in the to-do app) for login
+and used toastify to display that the login was sucessfull 
+and also we used toastify in the notes app to show the notification (that it was added)
+in the notes app we also learned CRUD operations
+Routing
+its the process of directing user to a particular page
+Global State Management
+It is the process of sharing data across the codebase to avoid prop drilling
+API
+api is the process of creating a bridge between two softwares
+Authentication System
+it is a process that verifies  who a user is before giving them acess to a app or website
