@@ -1,0 +1,42 @@
+
+
+
+notes app
+
+1.which files are there in notes app?
+2.what is the need of those files
+3.describe what is written in each file
+4.describe the flow of the system
+
+
+
+1. & 2.
+	main.jsx(Routing)
+	protected.jsx(Authentication route)
+	Session.jsx(AUTH SESSION)
+	SignIn.jsx & SignUp.jsx(Registration and login)
+	useAuthStore.js — Auth state (user, signIn, signOut)
+	supabaseClient.js (API CALL AND AUTHORIZATION)
+	App.jsx — overall foundations
+	Notes.jsx — main word (CRUD)
+	useNoteStore.jsx — Notes state and Supabase CRUD
+
+3.
+	main.jsx-Entry point configures React Router routes.
+	protected.jsx-guardrail checks authentication
+	Session.jsx-estores the existing Supabase session on load
+	SignIn.jsx & SignUp.jsx- Login and registration forms with input validation, toast alerts, and navigation
+	useAuthStore.js- Zustand store managing.
+	supabaseClient.js- Initializes and exports the supabase client using VITE_SUPABASE_URL and 	VITE_SUPABASE_ANON_KEY.
+	App.jsx-Authenticated layout shell for /notes; displays the user's name/email, a Logout button, and renders 	<Notes />.
+	Notes.jsx-main thing (CRUD)
+	useNoteStore.jsx-Zustand store managing notes and Supabase CRUD
+
+
+4.    
+	Startup: When the app opens, it checks if the user already has an active login session and restores it.
+	Auth Guard: If the user isn't logged in, they are redirected to the Sign In (or Sign Up) page.
+	Login: Once they sign in with email and password, the backend verifies them and opens the Notes page.
+	Load Notes: The Notes page automatically fetches all saved notes for that user from the database.
+	CRUD operations via : The user can add new notes, edit existing ones, or delete them—each action updates both 		the database and the screen immediately.
+	Logout: Clicking Logout ends the session, clears the user state, and returns them to the home page.
